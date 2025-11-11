@@ -1,0 +1,5 @@
+com\mycompany\motorinferencia\MotorInferencia.class
+controlador\ControladorInferencia.class
+modelo\Regla.class
+modelo\MotorInferencia.class
+vista\Vista.class
